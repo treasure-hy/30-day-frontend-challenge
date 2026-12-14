@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+  </head>
+  <body>
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Student details</legend>
+        <label for="fullname">Full name</label>
+        <input type="text" name="fullname" id="fullname" required />
+        <br /><br />
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" required />
+        <br /><br />
+        <label for="password">Password</label>
+        <input
+          type="password"
+          name="password"
+          id="password"
+          required
+        /><br /><br />
+        <label for="dob">Date of birth</label>
+        <input type="date" name="dob" id="dob" /><br /><br />
+        <p>Gender</p>
+        <input type="radio" name="gender" id="male" value="Male" />
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="Female" />
+        <label for="female">Female</label><br /><br />
+        <!-- course -->
+        <label for="course">Course:</label>
+        <select name="course" id="course">
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="JavaScript">JavaScript</option>
+        </select>
+        <br /><br />
+        <!-- interests -->
+        <p>Interests:</p>
+        <input type="checkbox" id="coding" name="interests" value="Coding" />
+        <label for="coding">Coding</label>
+
+        <input type="checkbox" id="design" name="interests" value="Design" />
+        <label for="design">Design</label>
+
+        <input type="checkbox" id="reading" name="interests" value="Reading" />
+        <label for="reading">Reading</label>
+        <br /><br />
+
+        <!-- Message -->
+        <label for="message">Message:</label>
+        <textarea name="message" id="message" rows="5" cols="30"></textarea>
+        <br /><br />
+
+        <!-- butons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
