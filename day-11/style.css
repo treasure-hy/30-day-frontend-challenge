@@ -1,0 +1,45 @@
+/*1. Testing specificity  */
+
+h1 {
+  color: blue;
+}
+
+.heading {
+  color: green;
+}
+
+#title {
+  color: red;
+}
+/* 2. Testing equalspecificity */
+.heading {
+  color: green;
+}
+
+.heading {
+  color: purple;
+}
+
+/* 3. Testing inline style */
+/* We will add this in the HTML */
+
+/*4. Testing !important */
+/* #title {
+  color: purple !important;
+} */
+
+/* 5. Testing inheritance */
+body {
+  color: brown;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 2px solid black;
+}
+/* 6. Specificity scores */
+
+/*
+1. h1 = 0,0,0,1
+2. .heading = 0,0,1,0
+3. #title = 0,1,0,0
+4. div.box = 0,0,1,1
+5. body p = 0,0,0,2
+*/
