@@ -1,0 +1,75 @@
+:root {
+  --primary-color: #17324d;
+  --accent-color: #2a9d8f;
+  --text-color: #24313f;
+  --background-color: #f4f7fb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+h1 {
+  color: #17324d;
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+h2 {
+  text-transform: capitalize;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+p {
+  font-size: 1rem;
+  text-align: left;
+  line-height: 1.6;
+}
+a {
+  color: #2563eb;
+}
+section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+.hero {
+  background-color: #17324d;
+  background-image: url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 40px 20px;
+}
+.hero h1 {
+  color: #ffffff;
+}
+#main-title {
+  text-transform: uppercase;
+}
+nav a {
+  font-weight: 600;
+  text-decoration: none;
+  color: rgb(42, 157, 143);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
