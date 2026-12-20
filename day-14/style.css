@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Sticky navigation */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #0b2a6b;
+  color: white;
+  padding: 20px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+/* Sections */
+section {
+  height: 500px;
+  padding: 40px;
+}
+
+#about {
+  background-color: lightblue;
+}
+
+#education {
+  background-color: lightyellow;
+}
+
+#contact {
+  background-color: lightpink;
+}
+
+/* Absolute positioning */
+.card {
+  position: relative;
+  background-color: white;
+  padding: 40px;
+  margin-top: 30px;
+  border-radius: 10px;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #e76f51;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+/* Relative positioning */
+.relative-box {
+  position: relative;
+  top: 20px;
+  left: 30px;
+  background-color: #2a9d8f;
+  color: white;
+  padding: 20px;
+  width: 220px;
+}
+
+/* Static positioning */
+.static-box {
+  position: static;
+  background-color: #17324d;
+  color: white;
+  padding: 20px;
+  width: 220px;
+  margin-top: 40px;
+}
+
+/* Back to top button */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #0b2a6b;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  z-index: 200;
+}
+/* Z-index practice */
+.overlap-box {
+  position: relative;
+  width: 180px;
+  height: 100px;
+  padding: 15px;
+}
+
+.box-one {
+  background-color: orange;
+  z-index: 1;
+}
+
+.box-two {
+  background-color: purple;
+  color: white;
+  z-index: 2;
+  top: -50px;
+  left: 50px;
+}
