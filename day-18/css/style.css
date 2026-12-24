@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #17324d;
+  --accent-color: #2a9d8f;
+  --text-color: #24313f;
+  --background-color: #f4f7fb;
+  --white: #ffffff;
+  --font-family: "Poppins", Arial, sans-serif;
+}
+
+/* General styling */
+body {
+  font-family: var(--font-family);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+h1 {
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+h2 {
+  text-transform: capitalize;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+p {
+  font-size: 1rem;
+  text-align: left;
+  line-height: 1.6;
+}
+
+a {
+  color: #2563eb;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+section {
+  background-color: var(--white);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background-color: var(--white);
+  border-radius: 10px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Hero section */
+.hero {
+  background-color: var(--primary-color);
+  background-image: url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  color: var(--white);
+}
+
+/* Main title */
+#main-title {
+  text-transform: uppercase;
+}
+
+/* Navigation links */
+nav a {
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Sticky Navigation */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--primary-color);
+  padding: 15px 20px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+/* Keyboard focus */
+a:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 4px;
+}
+
+/* Active links */
+a:active {
+  transform: scale(0.97);
+}
+
+/* CV photo gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Fixed Back to Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 200;
+  background-color: var(--accent-color);
+  color: var(--white);
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.back-to-top:hover {
+  background-color: var(--primary-color);
+  transform: translateY(-3px);
+}
+
+.back-to-top:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 4px;
+}
+
+.back-to-top:active {
+  transform: scale(0.97);
+}
+/* Contact form button */
+button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: var(--font-family);
+  font-size: 1rem;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--accent-color);
+  transform: translateY(-3px);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 4px;
+}
+
+button:active {
+  transform: scale(0.97);
+}
