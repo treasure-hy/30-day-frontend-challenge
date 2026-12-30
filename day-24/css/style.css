@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: darkblue;
+}
+
+p {
+  font-size: 18px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: teal;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.highlight {
+  color: teal;
+  background-color: lightyellow;
+  padding: 10px;
+}
+
+ul {
+  list-style-position: inside;
+}
